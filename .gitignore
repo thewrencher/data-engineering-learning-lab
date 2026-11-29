@@ -1,0 +1,11 @@
+# Python virtual environments
+.venv/
+venv/
+
+# Python generated files
+__pycache__/
+*.py[cod]
+
+# Local database files
+*.duckdb
+*.db
